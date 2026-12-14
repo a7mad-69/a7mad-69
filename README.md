@@ -11,14 +11,14 @@ Passionate about Data Science, Machine Learning, and Cloud Computing.
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 Computer Science student.
-- 📊 Interested in Data Science and Data Analytics.
-- 🤖 Currently learning Machine Learning.
-- ☁️ Exploring Cloud Computing.
-- 🚀 Building practical projects that turn data into insights and intelligent applications.
-- 🌱 Always learning and improving my technical skills.
+-  Computer Science student.
+-  Interested in Data Science and Data Analytics.
+-  Currently learning Machine Learning.
+-  Exploring Cloud Computing.
+-  Building practical projects that turn data into insights and intelligent applications.
+-  Always learning and improving my technical skills.
 
 ## 🛠️ Technical Skills
 
@@ -47,9 +47,9 @@ Passionate about Data Science, Machine Learning, and Cloud Computing.
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🧠 Brain Rot Assessment
+###  Brain Rot Assessment
 
 An end-to-end Machine Learning web application that predicts cognitive decay categories based on digital habits.
 
@@ -62,7 +62,7 @@ An end-to-end Machine Learning web application that predicts cognitive decay cat
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/a7mad-69/brain-rot-assessment)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge)](https://a7mad-69.github.io/brain-rot-assessment/)
 
-### 📊 Brainrot Data Analysis
+###  Brainrot Data Analysis
 
 Exploratory data analysis investigating relationships between short-form video consumption and cognitive performance.
 
@@ -73,7 +73,7 @@ Exploratory data analysis investigating relationships between short-form video c
 
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/a7mad-69/Brainrot-Data-Analysis)
 
-## 🎯 Current Learning Goals
+##  Current Learning Goals
 
 - Machine Learning
 - Applied Statistics

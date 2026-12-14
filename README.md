@@ -20,7 +20,7 @@ Passionate about Data Science, Machine Learning, and Cloud Computing.
 -  Building practical projects that turn data into insights and intelligent applications.
 -  Always learning and improving my technical skills.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Programming Languages
 
